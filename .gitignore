@@ -1,0 +1,36 @@
+# Local editor and system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
+*.swp
+
+# Local environments and generated build output
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+/build/
+/dist/
+/out/
+/coverage/
+
+# Keep locally generated identity material and secrets out of version control.
+.env
+.env.*
+!.env.example
+identity.key
+storage.key
+*.pass
+*.key
+*.pfx
+*.p12
+*.pem
+/secrets/
+/identities/
+
+# Release executables and installers belong in GitHub Releases, not Git history.
+*.exe
+*.msi
+*.AppImage

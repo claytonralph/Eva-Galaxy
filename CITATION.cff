@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you reference this project, please cite the technical white paper."
+title: "EVA-GALAXY: Flying Key (FK-1)"
+version: "1.0"
+date-released: 2026-12-04
+url: "https://github.com/claytonralph/Eva-Galaxy"
+authors:
+  - family-names: Clayton
+    given-names: Ralph
+    affiliation: VTM Labs
+preferred-citation:
+  type: report
+  title: "EVA-GALAXY: Flying Key (FK-1): A post-quantum cryptographic architecture for continuous hybrid key renewal and authenticated application agreement"
+  authors:
+    - family-names: Clayton
+      given-names: Ralph
+      affiliation: VTM Labs
+  institution:
+    name: VTM Labs
+  year: 2026
+  month: 12
+  version: "1.0"
+  url: "https://github.com/claytonralph/Eva-Galaxy/blob/main/publications/EVA-GALAXY-White-Paper-v1.0.pdf"
+keywords:
+  - post-quantum cryptography
+  - Flying Key
+  - hybrid key renewal
+  - authenticated agreement
+  - secure channels

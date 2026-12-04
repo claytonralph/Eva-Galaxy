@@ -1,0 +1,24 @@
+name: Documentation or research feedback
+description: Report a non-sensitive error or suggest a clarification.
+title: "[Documentation] "
+body:
+  - type: markdown
+    attributes:
+      value: "For potentially sensitive security findings, follow SECURITY.md. Do not publish secrets or confidential details."
+  - type: input
+    id: reference
+    attributes:
+      label: Paper version, page, section or repository file
+    validations:
+      required: true
+  - type: textarea
+    id: observation
+    attributes:
+      label: Observation or correction
+      description: Explain the issue and distinguish evidence from assumptions.
+    validations:
+      required: true
+  - type: textarea
+    id: references
+    attributes:
+      label: Supporting references (optional)

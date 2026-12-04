@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Security reporting guidance
+    url: https://github.com/claytonralph/Eva-Galaxy/blob/main/SECURITY.md
+    about: Please use the security reporting guidance for sensitive concerns.

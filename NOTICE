@@ -1,0 +1,15 @@
+EVA-GALAXY / Flying Key (FK-1)
+Dr. Ralph Clayton | VTM Labs
+Copyright 2026 Dr. Ralph Clayton.
+
+Original public repository documentation, excluding the separately marked
+white paper, is provided under the Apache License, Version 2.0.
+
+The white paper at publications/EVA-GALAXY-White-Paper-v1.0.pdf is separately
+copyrighted: © 2026 Dr. Ralph Clayton. All rights reserved.
+See publications/RIGHTS.md.
+
+This repository snapshot contains no cryptographic implementation or executable
+application. References to third-party standards, research and software do not
+assert ownership or redistribute their implementations. Any future software
+release will carry its applicable licence and dependency notices.
