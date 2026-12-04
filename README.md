@@ -6,7 +6,9 @@
 
 Dr. Ralph Clayton · VTM Labs
 
-[Technical white paper (PDF)](publications/EVA-GALAXY-White-Paper-v1.0.pdf) · [Architecture](docs/ARCHITECTURE.md) · [Research](docs/RESEARCH.md) · [Development status](docs/STATUS.md) · [Releases](https://github.com/claytonralph/Eva-Galaxy/releases)
+[![Zenodo publication](https://img.shields.io/badge/Zenodo-White%20Paper-1682D4)](https://zenodo.org/records/24844622)
+
+[Technical white paper (PDF)](publications/EVA-GALAXY-White-Paper-v1.0.pdf) · [Zenodo publication](https://zenodo.org/records/24844622) · [Architecture](docs/ARCHITECTURE.md) · [Research](docs/RESEARCH.md) · [Development status](docs/STATUS.md) · [Releases](https://github.com/claytonralph/Eva-Galaxy/releases)
 
 ## What is EVA-GALAXY?
 
@@ -44,7 +46,7 @@ Read the [architecture overview](docs/ARCHITECTURE.md) for the relationship betw
 *A post-quantum cryptographic architecture for continuous hybrid key renewal and authenticated application agreement*  
 Dr. Ralph Clayton, VTM Labs · Version 1.0 · 4 December 2026
 
-[Read or download the white paper](publications/EVA-GALAXY-White-Paper-v1.0.pdf). The paper presents the mathematical construction, conditional classical and quantum arguments, experimental evidence, implementation checkpoint and research limitations. [Publication details and integrity fingerprint](publications/README.md) are available separately.
+[Read the white paper on Zenodo](https://zenodo.org/records/24844622) or [download the repository PDF](publications/EVA-GALAXY-White-Paper-v1.0.pdf). The paper presents the mathematical construction, conditional classical and quantum arguments, experimental evidence, implementation checkpoint and research limitations. [Publication details and integrity fingerprint](publications/README.md) are available separately.
 
 ## Desktop application
 
@@ -66,7 +68,7 @@ The project welcomes constructive scientific discussion, mathematical review and
 
 ## Citation and licensing
 
-Please cite the white paper using [CITATION.cff](CITATION.cff) or the citation in the [publication record](publications/README.md). No DOI is assigned in this repository snapshot.
+Please cite the white paper using [CITATION.cff](CITATION.cff) or the citation in the [publication record](publications/README.md). The author has deposited the white paper on [Zenodo](https://zenodo.org/records/24844622) (record 24844622). Consult that record for its registered citation and DOI.
 
 The repository's original public documentation (other than the white paper) is licensed under the [Apache License 2.0](LICENSE). Future source distributions will identify their applicable licences and third-party notices. The white paper is separately copyrighted: **© 2026 Dr. Ralph Clayton. All rights reserved.** See [NOTICE](NOTICE) and [publication rights](publications/RIGHTS.md).
 

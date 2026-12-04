@@ -4,7 +4,7 @@
 
 ## Current public edition
 
-The public repository initially contains documentation and the **EVA-GALAXY Technical White Paper v1.0**. The white paper version is not a software release number. The referenced ASCENDANT 2.0.0-alpha2 prototype is an engineering checkpoint, not a publicly distributed binary.
+The public repository initially contains documentation and the **EVA-GALAXY Technical White Paper v1.0**. The white paper is also deposited on [Zenodo (record 24844622)](https://zenodo.org/records/24844622). The white paper version is not a software release number. The referenced ASCENDANT 2.0.0-alpha2 prototype is an engineering checkpoint, not a publicly distributed binary.
 
 The project owner will publish source and working software separately when the experimental release is prepared. This snapshot intentionally includes no executable, installer, dependency bundle, build script or source implementation.
 

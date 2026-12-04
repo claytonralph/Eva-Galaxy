@@ -20,7 +20,7 @@ preferred-citation:
   year: 2026
   month: 12
   version: "1.0"
-  url: "https://github.com/claytonralph/Eva-Galaxy/blob/main/publications/EVA-GALAXY-White-Paper-v1.0.pdf"
+  url: "https://zenodo.org/records/24844622"
 keywords:
   - post-quantum cryptography
   - Flying Key
