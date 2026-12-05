@@ -1,19 +1,17 @@
 # Releases and software distribution
 
-[Repository home](../README.md) · [GitHub Releases](https://github.com/claytonralph/Eva-Galaxy/releases)
+[Home](../README.md) · [Download directory](../Releases/v1.0.0/)
 
-## Current public edition
+The first experimental desktop distribution, v1.0.0, is now available in the repository's `Releases/v1.0.0/` folder. This is a repository-folder distribution, not a claim that a separate tagged GitHub Release has been published. The technical white paper version and native engine version are distinct.
 
-The public repository initially contains documentation and the **EVA-GALAXY Technical White Paper v1.0**. The white paper is also deposited on [Zenodo (record 24844622)](https://zenodo.org/records/24844622). The white paper version is not a software release number. The referenced ASCENDANT 2.0.0-alpha2 prototype is an engineering checkpoint, not a publicly distributed binary.
+| Asset | Link |
+| --- | --- |
+| Windows installer ZIP | [Download](../Releases/v1.0.0/EVA-GALAXY-v1.0.0-RC-Setup-Windows-x64.zip) |
+| Windows portable ZIP | [Download](../Releases/v1.0.0/EVA-GALAXY-v1.0.0-RC-Windows-x64.zip) |
+| Linux portable ZIP | [Download](../Releases/v1.0.0/EVA-GALAXY-v1.0.0-RC-Linux-x64.zip) |
+| Source-review ZIP | [Download](../Releases/v1.0.0/EVA-GALAXY-v1.0.0-SOURCE-REVIEW.zip) |
+| SHA-256 manifest | [Checksums](../Releases/v1.0.0/SHA256SUMS.txt) |
 
-The project owner will publish source and working software separately when the experimental release is prepared. This snapshot intentionally includes no executable, installer, dependency bundle, build script or source implementation.
+The accepted installer executable is wrapped in a ZIP. The checksum manifest covers that outer ZIP. Original RC filenames and binary hashes are retained. The Linux AppImage is deferred. Read the [user guide](../USER-GUIDE.md) and [release notes](../Releases/v1.0.0/RELEASE-NOTES.md).
 
-## Planned release contents
-
-An actual software release should identify its version, source revision, supported platforms, dependencies, licence and notices, known limitations, build and installation instructions, and SHA-256 fingerprints of the exact released files. Platform signing status and the scope of the acceptance tests should be stated explicitly.
-
-Only binaries actually attached to a public release should be presented as public downloads. An integrity fingerprint identifies bytes; it is not a substitute for authenticity or security review.
-
-## Research use
-
-The eventual experimental release is intended for controlled evaluation using non-sensitive data. The documentation does not establish suitability for sensitive communications. Do not interpret an alpha designation or native test success as independent security certification.
+The software is experimental and unsigned. Redistribution rights and corresponding-source obligations are not fully cleared. Independent audit and physical internet connectivity qualification remain outstanding. Use only controlled experiments with synthetic data. A checksum identifies bytes, not the publisher's identity.

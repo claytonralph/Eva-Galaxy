@@ -1,6 +1,6 @@
 # EVA-GALAXY FK-1 v1.0.0 Experimental
 
-**Experimental release candidate.** Publication is subject to owner approval of redistribution rights, source disclosure and the unsigned-binary policy.
+**Published experimental desktop distribution (5 December 2026).** The four ZIP archives retain their accepted RC filenames. The Windows installer is wrapped in a ZIP; the manifest covers that outer ZIP. Redistribution and source-disclosure review and the unsigned-binary policy remain outstanding.
 
 The first desktop release of EVA-GALAXY provides an experimental encrypted communications application for Windows x86-64 and Linux x86-64. The release version identifies the desktop distribution, not a new cryptographic protocol version. It retains the v0.3.0 FK-1 engine with canonical maintenance B, the qualified ASCENDANT IV application protocol version 2 bridge, LOCK-S and LOCK-S-APEX.
 
@@ -24,3 +24,5 @@ The v1.0.0 Windows installer has passed installed runtime acceptance and indepen
 This application is for controlled evaluation with consenting peers and synthetic, non-sensitive data. It has not received independent cryptographic certification or a complete formal proof. Physical interoperability and live internet operation remain separate verification gates. The private network must already be administered and authorised by the operators. Peer identity verification must not be bypassed. Native acknowledgements are not human read receipts or proof of saving. No claim of guaranteed post-compromise recovery, secure memory erasure, anonymity or production readiness is made.
 
 Read START-HERE.md in each package. Obtain checksums through a trusted channel and verify the actual downloaded assets. The final package inventory and third-party notices must accompany redistribution; checksums alone do not authenticate the publisher.
+
+[User guide](../../USER-GUIDE.md) · [Build guide](../../BUILD.md) · [Source views](../../src/v1.0.0/) · [SHA-256 checksums](SHA256SUMS.txt)

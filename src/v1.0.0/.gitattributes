@@ -1,0 +1,2 @@
+# Preserve the verified source-view bytes across Windows and Linux checkouts.
+* -text

@@ -2,14 +2,18 @@ EVA-GALAXY / Flying Key (FK-1)
 Dr. Ralph Clayton | VTM Labs
 Copyright 2026 Dr. Ralph Clayton.
 
-Original public repository documentation, excluding the separately marked
-white paper, is provided under the Apache License, Version 2.0.
+Original public repository documentation is provided under the Apache
+License, Version 2.0, subject to separately identified publication rights.
+See publications/RIGHTS.md for the owner-supplied Zenodo deposit licences
+and the distinct status of the archived repository PDF.
 
-The white paper at publications/EVA-GALAXY-White-Paper-v1.0.pdf is separately
-copyrighted: © 2026 Dr. Ralph Clayton. All rights reserved.
-See publications/RIGHTS.md.
+The repository distributes experimental desktop v1.0.0 software and a
+pinned source-review archive. Original source licences and notices are
+retained in the source packet and browsable views. Third-party runtime
+components remain governed by their own applicable terms. The source
+packet includes dependency inventories, source identities and notices;
+these are not complete redistribution clearance or a blanket licence
+grant. See BUILD.md and the release notes.
 
-This repository snapshot contains no cryptographic implementation or executable
-application. References to third-party standards, research and software do not
-assert ownership or redistribute their implementations. Any future software
-release will carry its applicable licence and dependency notices.
+No third-party rights are waived or reassigned by the repository licence.
+No independent security certification or publisher signature is claimed.

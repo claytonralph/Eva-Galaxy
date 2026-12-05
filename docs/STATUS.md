@@ -1,36 +1,27 @@
 # Development status
 
-[Repository home](../README.md)
+[Repository home](../README.md) · [Downloads](../Releases/v1.0.0/)
 
-**Publication baseline:** 4 December 2026, ASCENDANT 2.0.0-alpha2. This is a fixed historical snapshot, not a live tracker.
-
-## Experimental prototype
+**Current distribution:** v1.0.0 Experimental, published 5 December 2026. This supersedes the historical ASCENDANT 2.0.0-alpha2 desktop status without changing the historical white paper.
 
 | Area | Recorded state |
 | --- | --- |
-| FK-1 channel | Implemented refined LOCK-S profiles, mandatory dual-KEM renewal and initial application-data embargo. |
-| Windows | Native standalone application and Setup installation, launch and uninstall acceptance passed. |
-| Linux | Native standalone application and AppImage extract-and-run acceptance passed. |
-| Communications | Authenticated bidirectional messaging and bounded file transfer; bridge acknowledgement is not proof of human receipt. |
-| Identity management | Separate passphrase-file workflow, protected new secret-file creation, and non-destructive offline migration tested. |
-| Optional evidence | ECHO-R demonstration and offline receipt review included. |
-| Mathematical assurance | Conditional arguments and open obligations; no checked whole-protocol proof. |
-| Public software | Not distributed in this documentation snapshot. |
+| FK-1 channel | Native v0.3.0 maintenance B; refined LOCK-S profiles, mandatory hybrid renewal, initial application-data embargo. |
+| Windows x64 portable | Native laboratory acceptance passed. |
+| Windows x64 installer | OMEGA v1.0.0 compilation, installation, 1,035 payload hashes, installed runtime, four launch modes, uninstallation and independent artifact inspection passed. |
+| Linux x86-64 portable | Compatible rebuild; 438 payload hashes, original full bundled self-test and four launch modes passed. |
+| Linux ABI | 53 ELF checks; maximum observed glibc requirement 2.38. Ubuntu and Debian graphical launches observed. |
+| Messaging and files | Both profiles passed exact 8 MiB transfer and incomplete-transfer disposal. Acknowledgements are not human read receipts. |
+| Identity | Separate passphrase-file workflow, independently verified public pins and offline migration. |
+| Network | Controlled local/isolated LAN and managed-network acceptance; physical cross-platform and live WAN acceptance open. |
+| Source | Pinned source packet published, with separate browsable views. Linux source-only desktop assembly using verified native binaries tested. |
+| Security assurance | Conditional mathematical arguments; no independent audit or checked whole-protocol proof. |
+| Distribution | Four ZIP assets published in the repository folder; unsigned, rights review outstanding. |
 
-The tested desktop distributions are amd64/x86_64. The recorded bridge file-transfer limit at the baseline is 128 KiB. The Linux AppImage tests do not establish native FUSE behaviour across distributions. Windows code signing and independent physical-machine acceptance remain outstanding.
+The historical 128 KiB prototype limit was superseded by the current 8 MiB attachment cap. New secret creation is permission-checked; selected existing files are not automatically certified safe. Identity migration retains the old identity and is not revocation or compromise recovery.
 
-New Windows passphrase files were tested with a protected current-user access-control list; new Linux files were tested with mode 0600. Existing selected files are not automatically certified by those checks. Migration creates a new encrypted copy retaining the same public identity; it does not revoke the original identity or repair prior exposure.
+## Remaining milestones
 
-## Recorded evidence
+Physical two-device interoperability; authorised live VPN acceptance; wider device and platform evaluation; independent cryptographic and implementation review; dependency and corresponding-source clearance; publisher signing; compatible AppImage if separately qualified. No public internet discovery, relay service, Android or macOS build is included in this release.
 
-The publication describes the accepted native maintenance and alpha2 workflow results, including separate Windows and Linux jobs, a Linux race-detector suite, Windows native tests and adapted local communication regressions. The evidence identifies scoped behaviours under tested environments. It is not an independent audit or a guarantee for all hardware and operating-system configurations.
-
-## Remaining product milestones
-
-1. Extend bounded file transfers and meaningful progress reporting without weakening authenticated acceptance.
-2. Refine cancellation, reconnect behaviour and unresolved-delivery semantics.
-3. Evaluate Internet connectivity beyond private-network testing as a separate design problem.
-4. Complete physical two-machine testing, wider platform checks and ordinary-device performance measurements.
-5. Obtain independent scientific and implementation review and finalise source provenance, release packaging and distribution rights.
-
-No new public release date is announced. See [release information](RELEASES.md) and the [white paper](../publications/EVA-GALAXY-White-Paper-v1.0.pdf) for the publication's exact evidence and limitations.
+See the [acceptance summary](../src/v1.0.0/ACCEPTANCE.md), [release notes](../Releases/v1.0.0/RELEASE-NOTES.md) and [research overview](RESEARCH.md). The historical research evidence remains unchanged.

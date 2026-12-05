@@ -1,9 +1,16 @@
-# EVA-GALAXY releases
+# EVA-GALAXY desktop releases
+
+[Home](../README.md) · [User guide](../USER-GUIDE.md)
 
 ## v1.0.0 Experimental
 
-The `v1.0.0/` folder contains the exact OMEGA-qualified Windows installer, Windows portable and Linux portable archives, the corresponding source-review archive, release notes and SHA-256 checksums. RC filenames are retained to preserve the qualified asset identities.
+| Download | Description |
+| --- | --- |
+| [Windows Setup ZIP](v1.0.0/EVA-GALAXY-v1.0.0-RC-Setup-Windows-x64.zip) | Extract and run the verified unsigned per-user installer. |
+| [Windows portable ZIP](v1.0.0/EVA-GALAXY-v1.0.0-RC-Windows-x64.zip) | Extract the complete folder and launch EVA-GALAXY.exe. |
+| [Linux portable ZIP](v1.0.0/EVA-GALAXY-v1.0.0-RC-Linux-x64.zip) | Extract the complete folder and launch EVA-GALAXY in a compatible graphical environment. |
+| [Source-review ZIP](v1.0.0/EVA-GALAXY-v1.0.0-SOURCE-REVIEW.zip) | Exact source packet, build inputs and dependency-review records. |
 
-Before public distribution, review third-party redistribution rights, historical source content and the unsigned-binary policy. The software is experimental and has not received independent cryptographic certification.
+[SHA-256 checksums](v1.0.0/SHA256SUMS.txt) · [Release notes](v1.0.0/RELEASE-NOTES.md) · [Build guide](../BUILD.md)
 
-For a repository folder, merge `Releases/` into the repository root and commit only that directory. For an actual GitHub Release, create tag `v1.0.0` and attach the individual assets and `SHA256SUMS.txt` from `v1.0.0/`; use `RELEASE-NOTES.md` as the release description. A Git commit alone does not create a GitHub Release.
+All four archives are available directly from this repository folder. The installer is inside a ZIP; the manifest covers that outer archive. The RC filenames preserve the accepted release identities. Verify downloads using a trusted checksum source, and read the package's own START-HERE.md. The release is experimental and unsigned; independent audit, physical interoperability and third-party redistribution clearance remain outstanding. Use synthetic, non-sensitive data only.

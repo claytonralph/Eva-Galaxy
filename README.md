@@ -1,32 +1,51 @@
-# EVA-GALAXY
+# EVA-GALAXY | Flying Key (FK-1)
 
-### Flying Key (FK-1)
-
-**An experimental post-quantum cryptographic architecture for continuous hybrid key renewal and authenticated application agreement.**
+**An experimental post-quantum cryptographic architecture for continuously renewed hybrid secure channels and authenticated application agreement.**
 
 Dr. Ralph Clayton · VTM Labs
 
-[![Zenodo publication](https://img.shields.io/badge/Zenodo-White%20Paper-1682D4)](https://zenodo.org/records/24844622)
+[Download v1.0.0](Releases/v1.0.0/) · [User guide](USER-GUIDE.md) · [Source code](src/v1.0.0/) · [Build guide](BUILD.md) · [Security](SECURITY.md) · [Research](docs/RESEARCH.md)
 
-[Technical white paper (PDF)](publications/EVA-GALAXY-White-Paper-v1.0.pdf) · [Zenodo publication](https://zenodo.org/records/24844622) · [Architecture](docs/ARCHITECTURE.md) · [Research](docs/RESEARCH.md) · [Development status](docs/STATUS.md) · [Releases](https://github.com/claytonralph/Eva-Galaxy/releases)
+![EVA-GALAXY v1.0.0 desktop, captured from the published Linux executable](screenshots/linux-v1.0.0.png)
 
-## What is EVA-GALAXY?
+*Actual experimental Linux application, captured in a clean graphical session. No private identities or communications are displayed.*
 
-EVA-GALAXY investigates a secure communications channel whose cryptographic state evolves throughout the lifetime of a connection. Its original proposed architecture, Flying Key (FK-1), combines continuous directional record-key evolution, recurring bilateral hybrid key establishment and identity-authenticated agreement before application data is accepted.
+## Download the desktop application
 
-FK-1 operates within hybrid TLS 1.3. It uses established cryptographic primitives, including ML-KEM-768, ML-DSA-65 and AES-256-GCM. The contribution is their protocol-level composition and the authenticated application-acceptance contract, not a replacement block cipher or a new lattice primitive.
+The v1.0.0 experimental desktop distribution was published on 5 December 2026. All four ZIP archives are available in this repository's [Releases/v1.0.0 directory](Releases/v1.0.0/).
+
+| Distribution | Download | Platform |
+| --- | --- | --- |
+| Windows installer | [Setup ZIP](https://github.com/claytonralph/Eva-Galaxy/raw/refs/heads/main/Releases/v1.0.0/EVA-GALAXY-v1.0.0-RC-Setup-Windows-x64.zip) | Windows x64, unsigned |
+| Windows portable | [Portable ZIP](https://github.com/claytonralph/Eva-Galaxy/raw/refs/heads/main/Releases/v1.0.0/EVA-GALAXY-v1.0.0-RC-Windows-x64.zip) | Windows x64 |
+| Linux portable | [Portable ZIP](https://github.com/claytonralph/Eva-Galaxy/raw/refs/heads/main/Releases/v1.0.0/EVA-GALAXY-v1.0.0-RC-Linux-x64.zip) | Linux x86-64, compatible graphical environment |
+| Source review | [Source ZIP](https://github.com/claytonralph/Eva-Galaxy/raw/refs/heads/main/Releases/v1.0.0/EVA-GALAXY-v1.0.0-SOURCE-REVIEW.zip) | Pinned build inputs and notices |
+
+[SHA-256 checksums](Releases/v1.0.0/SHA256SUMS.txt) · [Release notes](Releases/v1.0.0/RELEASE-NOTES.md) · [Installation and setup](USER-GUIDE.md)
+
+**Experimental, unsigned software for controlled evaluation with synthetic, non-sensitive data.** Independent cryptographic auditing, physical interoperability, live internet qualification and third-party redistribution review remain open. A hash identifies the expected bytes; it is not publisher authentication. Do not bypass identity or OS security checks. The archives retain their accepted RC filenames.
+
+## What the application does
+
+- Protected local identity creation, separate passphrase files and independently verified peer public identities.
+- Authenticated private messaging and files from 1 byte to 8 MiB.
+- Standard LOCK-S and LOCK-S-APEX security profiles.
+- Explicitly authorised LAN or separately managed VPN connections, with manual address entry and no built-in public relay or automatic discovery.
+- Optional ECHO-R receipt tooling, offline receipt review and non-destructive identity migration.
+
+Windows portable, compatible Linux portable and the Windows v1.0.0 installer passed laboratory runtime acceptance. Both security profiles passed exact 8 MiB transfers and interrupted-transfer disposal. See [development status](docs/STATUS.md) and [acceptance summary](src/v1.0.0/ACCEPTANCE.md) for the scope of the evidence.
 
 ## The three pillars of Flying Key
+
+EVA-GALAXY investigates a secure communications channel whose cryptographic state evolves throughout a connection. FK-1 operates within hybrid TLS 1.3. Its contribution is a proposed protocol-level composition and authenticated application-acceptance contract, not a new block cipher or lattice primitive.
 
 | Mechanism | Responsibility |
 | --- | --- |
 | **TRAJECTORY** | Continuous directional record-key evolution and authenticated encryption. |
-| **TURN** | Replenishment of shared secret material through recurring bilateral ML-KEM-768 and X25519 contributions. |
+| **TURN** | Replenishment through recurring bilateral ML-KEM-768 and X25519 contributions. |
 | **LOCK-S** | Key confirmation and identity-signed transcript agreement before application acceptance. |
 
-The architecture also includes APEX, an experimental ML-DSA-65 TLS opening profile; a protected signer boundary; and optional ECHO-R signed checkpoint evidence. ECHO-R is not a fourth cryptographic pillar.
-
-Read the [architecture overview](docs/ARCHITECTURE.md) for the relationship between these mechanisms and the [research overview](docs/RESEARCH.md) for the mathematical rationale.
+APEX is an experimental ML-DSA-65 TLS opening profile. A separate identity-operation process supports protected signing. Optional ECHO-R is not a fourth cryptographic pillar. See the [architecture overview](docs/ARCHITECTURE.md).
 
 ## Cryptographic foundations
 
@@ -40,38 +59,24 @@ Read the [architecture overview](docs/ARCHITECTURE.md) for the relationship betw
 | AES-256-GCM | Authenticated record encryption |
 | Hybrid TLS 1.3 | Outer transport and initial session establishment |
 
-## Technical white paper
+## Scientific publications
 
 **EVA-GALAXY: Flying Key (FK-1)**  
 *A post-quantum cryptographic architecture for continuous hybrid key renewal and authenticated application agreement*  
-Dr. Ralph Clayton, VTM Labs · Version 1.0 · 4 December 2026
+Dr. Ralph Clayton, VTM Labs · Technical White Paper v1.0 · 4 December 2026
 
-[Read the white paper on Zenodo](https://zenodo.org/records/24844622) or [download the repository PDF](publications/EVA-GALAXY-White-Paper-v1.0.pdf). The paper presents the mathematical construction, conditional classical and quantum arguments, experimental evidence, implementation checkpoint and research limitations. [Publication details and integrity fingerprint](publications/README.md) are available separately.
+[Technical white paper PDF](publications/EVA-GALAXY-White-Paper-v1.0.pdf) · [Zenodo white paper record](https://zenodo.org/records/24844622) · [Consolidated scientific research record](https://zenodo.org/records/24853925) · [Publication details](publications/README.md)
 
-## Desktop application
+The white paper presents the mathematical construction, conditional classical and quantum arguments, experimental evidence and research limitations. FK-1 has no checked whole-protocol proof or independent production security certification. The quantum arguments depend on their specified oracle models and primitive, freshness, identity and erasure assumptions. No unconditional quantum-security, universal superiority to TLS, or established worldwide scientific-priority claim is made.
 
-A native-tested experimental prototype has been developed for Windows and Linux. The ASCENDANT 2.0.0-alpha2 checkpoint demonstrates authenticated messaging, bounded file transfer, explicit peer pins, protected identity creation, offline identity migration and optional receipt review. The recorded standalone Windows and Linux builds passed their respective native acceptance workflows.
+## Source, development and review
 
-**Public software distribution has not yet begun.** This repository currently publishes documentation and the white paper. Source code, installers, final release checksums and build instructions will be added with a separately prepared experimental software release. No download link on this page represents an already published installer.
+The desktop distribution version is distinct from the native FK-1 v0.3.0 engine (maintenance B) and application protocol 2. The [browsable source views](src/v1.0.0/) retain the original code bytes; the [source archive](Releases/v1.0.0/EVA-GALAXY-v1.0.0-SOURCE-REVIEW.zip) is the authoritative pinned build-input packet. The browsable copies alone are not complete build trees.
 
-See [development status](docs/STATUS.md) and [release information](docs/RELEASES.md).
-
-## Scientific scope
-
-The project distinguishes published component results, conditional mathematical arguments, unchecked written proofs and bounded experimental evidence. FK-1 has not undergone a checked whole-protocol proof or independent production security certification. The quantum arguments are conditional on specified quantum random oracle models and primitive, freshness, identity and erasure assumptions.
-
-EVA-GALAXY is intended for research and experimental evaluation, not sensitive production communications. No claim of unconditional quantum security, universal superiority to TLS or established worldwide scientific priority is made.
-
-## Participate
-
-The project welcomes constructive scientific discussion, mathematical review and documentation feedback. See [contributing](CONTRIBUTING.md) and the [security policy](SECURITY.md). The [bibliography](docs/REFERENCES.md) identifies relevant standards and prior art.
+[Build guide](BUILD.md) · [FAQ](FAQ.md) · [Contributing](CONTRIBUTING.md) · [Security reporting](SECURITY.md) · [Bibliography](docs/REFERENCES.md) · [Changelog](CHANGELOG.md)
 
 ## Citation and licensing
 
-Please cite the white paper using [CITATION.cff](CITATION.cff) or the citation in the [publication record](publications/README.md). The author has deposited the white paper on [Zenodo](https://zenodo.org/records/24844622) (record 24844622). Consult that record for its registered citation and DOI.
-
-The repository's original public documentation (other than the white paper) is licensed under the [Apache License 2.0](LICENSE). Future source distributions will identify their applicable licences and third-party notices. The white paper is separately copyrighted: **© 2026 Dr. Ralph Clayton. All rights reserved.** See [NOTICE](NOTICE) and [publication rights](publications/RIGHTS.md).
-
----
+Please cite the technical white paper using [CITATION.cff](CITATION.cff). Original repository documentation is under [Apache 2.0](LICENSE), subject to the separate publication rights and third-party notices. The author identifies the Zenodo white paper deposit as Apache 2.0 and the consolidated research deposit as CC BY 4.0. See [publication rights](publications/RIGHTS.md) for the distinction between those records and the locally archived PDF. Software and bundled third-party components have their own applicable notices; redistribution review remains outstanding.
 
 **EVA-GALAXY · Flying Key (FK-1) · VTM Labs**

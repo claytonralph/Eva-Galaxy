@@ -1,0 +1,7 @@
+# GENESIS V | external acceptance kit
+
+Use the delivered immutable v1.0 prototype and the separately versioned GENESIS product candidate. Reviewers need the exact commit, OS, Python version, package SHA-256 and frozen source manifest. Use disposable identities and synthetic messages/files. Do not post private identity files, passphrases, conversation contents, raw audit records or identifying network configuration.
+
+Physical two-machine test: use two authorised Windows/Linux amd64 machines on a private network, independently exchange public pins, choose explicit matching profile, enable LAN only with consent, confirm real two-way text and bounded file exchange, manually save to a new destination, inspect acknowledgements and termination. Repeat with each platform pair available, and report measured times. CI same-runner private-address evidence is not physical two-machine evidence.
+
+Independent reviewers: examine frozen source and product adapter separately, model-to-code correspondence, application frame/close semantics, GUI state, bounded file handling, package provenance, signer trust boundary, and known scientific obligations. Acknowledge scope and disclosure limitations. Report expected versus observed behaviour, versions, reproducible benign fixtures and impact. No claim of no defects, whole-protocol proof or production suitability. Public distribution remains subject to rights/provenance review.
