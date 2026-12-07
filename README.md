@@ -67,7 +67,7 @@ For developers integrating Flying Key (FK-1) into their own software, the separa
 
 | Package or platform | Availability |
 | --- | --- |
-| Go library | Source module |
+| Go library | [v0.1.2 source module](https://github.com/claytonralph/Eva-Galaxy-FK01/releases/tag/v0.1.2) |
 | Python SDK | [PyPI v0.1.2](https://pypi.org/project/eva-fk1/0.1.2/); requires verified native executables |
 | Master SDK | Go and Python sources and native executables |
 | Windows AMD64 | Native acceptance passed |
@@ -77,12 +77,12 @@ For developers integrating Flying Key (FK-1) into their own software, the separa
 
 ### Go library
 
-[FK-1 core Go reference](https://pkg.go.dev/github.com/claytonralph/Eva-Galaxy-FK01/fk1) · [EVA-GALAXY transport Go reference](https://pkg.go.dev/github.com/claytonralph/Eva-Galaxy-FK01/evagalaxy)
+[FK-1 core Go reference v0.1.2](https://pkg.go.dev/github.com/claytonralph/Eva-Galaxy-FK01@v0.1.2/fk1) · [EVA-GALAXY transport Go reference v0.1.2](https://pkg.go.dev/github.com/claytonralph/Eva-Galaxy-FK01@v0.1.2/evagalaxy)
 
-Both packages are indexed on pkg.go.dev at v0.1.1. The Go documentation is generated from the tagged source; historical package comments may describe older research profiles. Consult the current SDK security and application-contract documentation before selecting a profile.
+The [Go v0.1.2 maintenance release](https://github.com/claytonralph/Eva-Galaxy-FK01/releases/tag/v0.1.2) is published and corrects historical API comments without changing executable Go logic. Both packages were previously indexed at v0.1.1; indexing of v0.1.2 and installation through the public module proxy remain independently unverified. Consult the current SDK security and application-contract documentation before selecting a profile.
 
 ```sh
-go get github.com/claytonralph/Eva-Galaxy-FK01@v0.1.1
+go get github.com/claytonralph/Eva-Galaxy-FK01@v0.1.2
 ```
 
 ### Install the Python adapter
@@ -94,7 +94,7 @@ python -m pip install eva-fk1==0.1.2
 python -c "import eva_fk1; print(eva_fk1.__version__)"
 ```
 
-The Python adapter is published separately on [PyPI](https://pypi.org/project/eva-fk1/). It does not contain the native cryptographic engine. Download the verified Windows or Linux AMD64 executables from the [Master SDK v0.1.1 release](https://github.com/claytonralph/Eva-Galaxy-FK01/releases/tag/v0.1.1) and follow the developer documentation. Do not bypass executable verification. Python adapter v0.1.2, Master SDK v0.1.1 and desktop application v1.0.0 are distinct distribution versions.
+The Python adapter is published separately on [PyPI](https://pypi.org/project/eva-fk1/). It does not contain the native cryptographic engine. Download the verified Windows or Linux AMD64 executables from the [Master SDK v0.1.1 release](https://github.com/claytonralph/Eva-Galaxy-FK01/releases/tag/v0.1.1) and follow the developer documentation. Do not bypass executable verification. Go library v0.1.2, Python adapter v0.1.2, Master SDK v0.1.1 and desktop application v1.0.0 are separately versioned distributions.
 
 The SDK is distributed under Apache 2.0, subject to applicable notices. The SDK v0.1.1 release is unsigned and provides SHA-256 integrity checksums. Independent security auditing and macOS native runtime qualification remain outstanding. The SDK version is separate from the desktop application version.
 
