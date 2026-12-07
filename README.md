@@ -4,7 +4,7 @@
 
 Dr. Ralph Clayton · VTM Labs
 
-[![PyPI version](https://img.shields.io/pypi/v/eva-fk1)](https://pypi.org/project/eva-fk1/)
+[![PyPI version](https://img.shields.io/pypi/v/eva-fk1)](https://pypi.org/project/eva-fk1/) [![Go Reference: FK-1](https://pkg.go.dev/badge/github.com/claytonralph/Eva-Galaxy-FK01/fk1.svg)](https://pkg.go.dev/github.com/claytonralph/Eva-Galaxy-FK01/fk1) [![Go Reference: transport](https://pkg.go.dev/badge/github.com/claytonralph/Eva-Galaxy-FK01/evagalaxy.svg)](https://pkg.go.dev/github.com/claytonralph/Eva-Galaxy-FK01/evagalaxy)
 
 [Download v1.0.0](Releases/v1.0.0/) · [User guide](USER-GUIDE.md) · [Source code](src/v1.0.0/) · [Developer SDK](https://github.com/claytonralph/Eva-Galaxy-FK01) · [Python on PyPI](https://pypi.org/project/eva-fk1/) · [Build guide](BUILD.md) · [Security](SECURITY.md) · [Research](docs/RESEARCH.md)
 
@@ -74,6 +74,16 @@ For developers integrating Flying Key (FK-1) into their own software, the separa
 | Linux AMD64 | Native acceptance passed |
 
 [Developer repository](https://github.com/claytonralph/Eva-Galaxy-FK01) · [SDK v0.1.1 downloads](https://github.com/claytonralph/Eva-Galaxy-FK01/releases/tag/v0.1.1) · [Developer API documentation](https://github.com/claytonralph/Eva-Galaxy-FK01/blob/main/docs/DEVELOPER-API.md)
+
+### Go library
+
+[FK-1 core Go reference](https://pkg.go.dev/github.com/claytonralph/Eva-Galaxy-FK01/fk1) · [EVA-GALAXY transport Go reference](https://pkg.go.dev/github.com/claytonralph/Eva-Galaxy-FK01/evagalaxy)
+
+Both packages are indexed on pkg.go.dev at v0.1.1. The Go documentation is generated from the tagged source; historical package comments may describe older research profiles. Consult the current SDK security and application-contract documentation before selecting a profile.
+
+```sh
+go get github.com/claytonralph/Eva-Galaxy-FK01@v0.1.1
+```
 
 ### Install the Python adapter
 
