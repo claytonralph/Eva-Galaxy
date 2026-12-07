@@ -4,7 +4,9 @@
 
 Dr. Ralph Clayton · VTM Labs
 
-[Download v1.0.0](Releases/v1.0.0/) · [User guide](USER-GUIDE.md) · [Source code](src/v1.0.0/) · [Developer SDK](https://github.com/claytonralph/Eva-Galaxy-FK01) · [Build guide](BUILD.md) · [Security](SECURITY.md) · [Research](docs/RESEARCH.md)
+[![PyPI version](https://img.shields.io/pypi/v/eva-fk1)](https://pypi.org/project/eva-fk1/)
+
+[Download v1.0.0](Releases/v1.0.0/) · [User guide](USER-GUIDE.md) · [Source code](src/v1.0.0/) · [Developer SDK](https://github.com/claytonralph/Eva-Galaxy-FK01) · [Python on PyPI](https://pypi.org/project/eva-fk1/) · [Build guide](BUILD.md) · [Security](SECURITY.md) · [Research](docs/RESEARCH.md)
 
 ![EVA-GALAXY v1.0.0 desktop, captured from the published Linux executable](screenshots/linux-v1.0.0.png)
 
@@ -66,12 +68,23 @@ For developers integrating Flying Key (FK-1) into their own software, the separa
 | Package or platform | Availability |
 | --- | --- |
 | Go library | Source module |
-| Python SDK | Installable wheel; requires verified native executables |
+| Python SDK | [PyPI v0.1.2](https://pypi.org/project/eva-fk1/0.1.2/); requires verified native executables |
 | Master SDK | Go and Python sources and native executables |
 | Windows AMD64 | Native acceptance passed |
 | Linux AMD64 | Native acceptance passed |
 
 [Developer repository](https://github.com/claytonralph/Eva-Galaxy-FK01) · [SDK v0.1.1 downloads](https://github.com/claytonralph/Eva-Galaxy-FK01/releases/tag/v0.1.1) · [Developer API documentation](https://github.com/claytonralph/Eva-Galaxy-FK01/blob/main/docs/DEVELOPER-API.md)
+
+### Install the Python adapter
+
+Requires Python 3.12 or newer:
+
+```sh
+python -m pip install eva-fk1==0.1.2
+python -c "import eva_fk1; print(eva_fk1.__version__)"
+```
+
+The Python adapter is published separately on [PyPI](https://pypi.org/project/eva-fk1/). It does not contain the native cryptographic engine. Download the verified Windows or Linux AMD64 executables from the [Master SDK v0.1.1 release](https://github.com/claytonralph/Eva-Galaxy-FK01/releases/tag/v0.1.1) and follow the developer documentation. Do not bypass executable verification. Python adapter v0.1.2, Master SDK v0.1.1 and desktop application v1.0.0 are distinct distribution versions.
 
 The SDK is distributed under Apache 2.0, subject to applicable notices. The SDK v0.1.1 release is unsigned and provides SHA-256 integrity checksums. Independent security auditing and macOS native runtime qualification remain outstanding. The SDK version is separate from the desktop application version.
 
