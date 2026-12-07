@@ -4,7 +4,7 @@
 
 Dr. Ralph Clayton · VTM Labs
 
-[Download v1.0.0](Releases/v1.0.0/) · [User guide](USER-GUIDE.md) · [Source code](src/v1.0.0/) · [Build guide](BUILD.md) · [Security](SECURITY.md) · [Research](docs/RESEARCH.md)
+[Download v1.0.0](Releases/v1.0.0/) · [User guide](USER-GUIDE.md) · [Source code](src/v1.0.0/) · [Developer SDK](https://github.com/claytonralph/Eva-Galaxy-FK01) · [Build guide](BUILD.md) · [Security](SECURITY.md) · [Research](docs/RESEARCH.md)
 
 ![EVA-GALAXY v1.0.0 desktop, captured from the published Linux executable](screenshots/linux-v1.0.0.png)
 
@@ -58,6 +58,22 @@ APEX is an experimental ML-DSA-65 TLS opening profile. A separate identity-opera
 | cSHAKE256 | Directional chain evolution |
 | AES-256-GCM | Authenticated record encryption |
 | Hybrid TLS 1.3 | Outer transport and initial session establishment |
+
+## FK-1 Developer SDK
+
+For developers integrating Flying Key (FK-1) into their own software, the separate experimental SDK provides a native Go library, a Python adapter and a combined Master SDK distribution.
+
+| Package or platform | Availability |
+| --- | --- |
+| Go library | Source module |
+| Python SDK | Installable wheel; requires verified native executables |
+| Master SDK | Go and Python sources and native executables |
+| Windows AMD64 | Native acceptance passed |
+| Linux AMD64 | Native acceptance passed |
+
+[Developer repository](https://github.com/claytonralph/Eva-Galaxy-FK01) · [SDK v0.1.1 downloads](https://github.com/claytonralph/Eva-Galaxy-FK01/releases/tag/v0.1.1) · [Developer API documentation](https://github.com/claytonralph/Eva-Galaxy-FK01/blob/main/docs/DEVELOPER-API.md)
+
+The SDK is distributed under Apache 2.0, subject to applicable notices. The SDK v0.1.1 release is unsigned and provides SHA-256 integrity checksums. Independent security auditing and macOS native runtime qualification remain outstanding. The SDK version is separate from the desktop application version.
 
 ## Scientific publications
 
