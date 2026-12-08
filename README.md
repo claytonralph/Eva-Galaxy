@@ -143,6 +143,24 @@ The desktop distribution version is distinct from the native FK-1 v0.3.0 engine 
 
 [Build guide](BUILD.md) · [FAQ](FAQ.md) · [Contributing](CONTRIBUTING.md) · [Security reporting](SECURITY.md) · [Bibliography](docs/REFERENCES.md) · [Changelog](CHANGELOG.md)
 
+## Support VTM Labs
+
+If you believe in open-source software and equal access to technology for everyone, consider donating to VTM Labs.
+
+Your donation will go directly towards cutting-edge research and the acquisition of laboratory hardware, helping us develop, test and improve open-source technology for the benefit of everyone.
+
+### Cryptocurrency donations
+
+| Cryptocurrency | Donation address |
+| --- | --- |
+| Zcash (ZEC) | `t1g4FKjmc4jxvVKZVRYesgHjzryFJx7SwPE` |
+| Bitcoin (BTC) | `bc1qtwyqjs53ea3hfhnwer49zag5w6wnqezf3rljxp` |
+| Litecoin (LTC) | `ltc1qhsjqh3lt6uvg6h7upx959rkml070yk7ul99f9m` |
+
+Please use the corresponding native cryptocurrency network and verify the address before sending. Donations are entirely voluntary.
+
+[Visit VTM Labs](https://vtmlabs.top/)
+
 ## Citation and licensing
 
 Please cite the technical white paper using [CITATION.cff](CITATION.cff). Original repository documentation is under [Apache 2.0](LICENSE), subject to the separate publication rights and third-party notices. The author identifies the Zenodo white paper deposit as Apache 2.0 and the consolidated research deposit as CC BY 4.0. See [publication rights](publications/RIGHTS.md) for the distinction between those records and the locally archived PDF. Software and bundled third-party components have their own applicable notices; redistribution review remains outstanding.
