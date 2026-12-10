@@ -7,13 +7,15 @@ License, Version 2.0, subject to separately identified publication rights.
 See publications/RIGHTS.md for the owner-supplied Zenodo deposit licences
 and the distinct status of the archived repository PDF.
 
-The repository distributes experimental desktop v1.0.0 software and a
-pinned source-review archive. Original source licences and notices are
+The repository distributes experimental GUARDIAN v1.0.1 software for Windows,
+Linux, macOS and Android, and retained source-review archives. Historical
+v1.0.0 desktop distributions remain available. Original source licences and notices are
 retained in the source packet and browsable views. Third-party runtime
 components remain governed by their own applicable terms. The source
 packet includes dependency inventories, source identities and notices;
 these are not complete redistribution clearance or a blanket licence
-grant. See BUILD.md and the release notes.
+grant. Identified third-party notices accompany the new macOS and Android
+application ZIPs. See BUILD.md and Releases/v1.0.1/RELEASE-NOTES.md.
 
 No third-party rights are waived or reassigned by the repository licence.
 No independent security certification or publisher signature is claimed.

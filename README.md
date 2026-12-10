@@ -35,26 +35,38 @@ The originality of the specific FK-1 design is attributed to its creator, Dr. Ra
 
 [![PyPI version](https://img.shields.io/pypi/v/eva-fk1)](https://pypi.org/project/eva-fk1/) [![Go Reference: FK-1](https://pkg.go.dev/badge/github.com/claytonralph/Eva-Galaxy-FK01/fk1.svg)](https://pkg.go.dev/github.com/claytonralph/Eva-Galaxy-FK01/fk1) [![Go Reference: transport](https://pkg.go.dev/badge/github.com/claytonralph/Eva-Galaxy-FK01/evagalaxy.svg)](https://pkg.go.dev/github.com/claytonralph/Eva-Galaxy-FK01/evagalaxy)
 
-[Download v1.0.0](Releases/v1.0.0/) · [User guide](USER-GUIDE.md) · [Source code](src/v1.0.0/) · [Developer SDK](https://github.com/claytonralph/Eva-Galaxy-FK01) · [Python on PyPI](https://pypi.org/project/eva-fk1/) · [Build guide](BUILD.md) · [Security](SECURITY.md) · [Research](docs/RESEARCH.md)
+[Download GUARDIAN v1.0.1 Experimental](https://github.com/claytonralph/Eva-Galaxy/releases/tag/v1.0.1) · [Historical v1.0.0](Releases/v1.0.0/) · [User guide](USER-GUIDE.md) · [Source code](src/v1.0.0/) · [Developer SDK](https://github.com/claytonralph/Eva-Galaxy-FK01) · [Python on PyPI](https://pypi.org/project/eva-fk1/) · [Build guide](BUILD.md) · [Security](SECURITY.md) · [Research](docs/RESEARCH.md)
 
 ![EVA-GALAXY v1.0.0 desktop, captured from the published Linux executable](screenshots/linux-v1.0.0.png)
 
 *Actual experimental Linux application, captured in a clean graphical session. No private identities or communications are displayed.*
 
-## Download the desktop application
+## Download EVA-GALAXY GUARDIAN v1.0.1 Experimental
 
-The v1.0.0 experimental desktop distribution was published on 5 December 2026. All four ZIP archives are available in this repository's [Releases/v1.0.0 directory](Releases/v1.0.0/).
+**10 December 2026 platform expansion:** GUARDIAN is now publicly available for Windows, Linux, macOS and Android. The new macOS and Android packages join the existing Windows/Linux RC6 release; no change to the accepted FK-1 cryptographic engine is claimed.
 
-| Distribution | Download | Platform |
+[Open the GitHub release](https://github.com/claytonralph/Eva-Galaxy/releases/tag/v1.0.1) · [Current SHA-256 asset manifest](Releases/v1.0.1/SHA256SUMS.txt) · [Current release notes](Releases/v1.0.1/RELEASE-NOTES.md)
+
+| Platform | Download | Qualification |
 | --- | --- | --- |
-| Windows installer | [Setup ZIP](https://github.com/claytonralph/Eva-Galaxy/raw/refs/heads/main/Releases/v1.0.0/EVA-GALAXY-v1.0.0-RC-Setup-Windows-x64.zip) | Windows x64, unsigned |
-| Windows portable | [Portable ZIP](https://github.com/claytonralph/Eva-Galaxy/raw/refs/heads/main/Releases/v1.0.0/EVA-GALAXY-v1.0.0-RC-Windows-x64.zip) | Windows x64 |
-| Linux portable | [Portable ZIP](https://github.com/claytonralph/Eva-Galaxy/raw/refs/heads/main/Releases/v1.0.0/EVA-GALAXY-v1.0.0-RC-Linux-x64.zip) | Linux x86-64, compatible graphical environment |
-| Source review | [Source ZIP](https://github.com/claytonralph/Eva-Galaxy/raw/refs/heads/main/Releases/v1.0.0/EVA-GALAXY-v1.0.0-SOURCE-REVIEW.zip) | Pinned build inputs and notices |
+| Windows x64 | [Installer EXE](https://github.com/claytonralph/Eva-Galaxy/releases/download/v1.0.1/EVA-GALAXY-v1.0.1-GUARDIAN-RC6-Setup.exe) · [Portable ZIP](https://github.com/claytonralph/Eva-Galaxy/releases/download/v1.0.1/EVA-GALAXY-v1.0.1-GUARDIAN-Windows-x64-RC6.zip) | Desktop laboratory acceptance |
+| Linux x86-64 | [Portable ZIP](https://github.com/claytonralph/Eva-Galaxy/releases/download/v1.0.1/EVA-GALAXY-v1.0.1-GUARDIAN-Linux-x64-RC6-B57-HOLD.zip) | Desktop laboratory acceptance; original filename and distribution conditions retained |
+| macOS Apple Silicon | [DMG + notices ZIP](https://github.com/claytonralph/Eva-Galaxy/releases/download/v1.0.1/EVA-GALAXY-GUARDIAN-v1.0.1-macOS-Apple-Silicon-Experimental.zip) | Native hosted GUI acceptance; not notarised |
+| macOS Intel | [DMG + notices ZIP](https://github.com/claytonralph/Eva-Galaxy/releases/download/v1.0.1/EVA-GALAXY-GUARDIAN-v1.0.1-macOS-Intel-Experimental.zip) | Native hosted GUI acceptance; not notarised |
+| Android ARM64 | [APK + notices ZIP](https://github.com/claytonralph/Eva-Galaxy/releases/download/v1.0.1/EVA-GALAXY-GUARDIAN-v1.0.1-Android-ARM64-Experimental.zip) | Compiled; physical-device acceptance pending |
+| Android x86-64 | [APK + notices ZIP](https://github.com/claytonralph/Eva-Galaxy/releases/download/v1.0.1/EVA-GALAXY-GUARDIAN-v1.0.1-Android-x86_64-Experimental.zip) | Android API 35 emulator consumer acceptance |
+| Cross-platform source | [Source candidate ZIP](https://github.com/claytonralph/Eva-Galaxy/releases/download/v1.0.1/EVA-GALAXY-1.0-PUBLIC-SOURCE-CANDIDATE.zip) | Retained platform build inputs and instructions; not a complete offline toolchain |
+| Original RC6 source | [RC6 source ZIP](https://github.com/claytonralph/Eva-Galaxy/releases/download/v1.0.1/EVA-GALAXY-GUARDIAN-1.0.1-current-source-RC6.zip) | Pinned original baseline |
+| Go SDK | [Go SDK ZIP](https://github.com/claytonralph/Eva-Galaxy/releases/download/v1.0.1/EVA-GALAXY-GUARDIAN-1.0.1-Go-SDK-RC6.zip) | Separate developer distribution |
+| Documentation | [Documentation and dependencies ZIP](https://github.com/claytonralph/Eva-Galaxy/releases/download/v1.0.1/EVA-GALAXY-GUARDIAN-v1.0.1-Documentation-Dependencies.zip) | Original RC6 documentation |
 
-[SHA-256 checksums](Releases/v1.0.0/SHA256SUMS.txt) · [Release notes](Releases/v1.0.0/RELEASE-NOTES.md) · [Installation and setup](USER-GUIDE.md)
+The Android consumer application supports protected identity provisioning, independently verified peer identities, direct private-network messaging and encrypted attachments using LOCK-S and LOCK-S-APEX. Android x86-64 emulator to Linux desktop qualification recorded four successful sessions (both profiles and roles), exact 131,073-byte attachments in both directions, two profile mismatch refusals, and real Android document-picker cancellation. The ARM64 APK uses the retained native engine but has not completed physical-device acceptance. Android consumer maximum-size transfers across physical devices are not established. Both Mac architectures passed hosted native GUI acceptance, including 8 MiB transfers. Fresh Linux GUI/native regressions also passed 8 MiB transfers and incomplete-transfer rejection for both profiles. All four new distribution ZIPs include the applicable identified third-party notices alongside the unchanged accepted binaries. This is technical notice reconciliation, not formal legal clearance or an exhaustive rights audit.
 
-**Experimental, unsigned software for controlled evaluation with synthetic, non-sensitive data.** Independent cryptographic auditing, physical interoperability, live internet qualification and third-party redistribution review remain open. A hash identifies the expected bytes; it is not publisher authentication. Do not bypass identity or OS security checks. The archives retain their accepted RC filenames.
+Extract each platform ZIP and retain its licence and notice directory. macOS users should select their processor architecture; Android users should select ARM64 for compatible physical devices or x86-64 for a compatible emulator. The Android APKs are debug-signed, Mac applications are not notarised, and Windows builds are unsigned. Do not disable OS security controls to run them. Verify downloaded assets against the current checksum manifest; hashes identify bytes, not publisher authenticity.
+
+**Experimental software for controlled evaluation with synthetic, non-sensitive data.** Independent security auditing, full physical interoperability, live WAN qualification and production signing remain outstanding. No warranty or production security guarantee is provided. Original software licences and third-party terms remain applicable.
+
+The earlier [v1.0.0 release archive](Releases/v1.0.0/) and its [checksums](Releases/v1.0.0/SHA256SUMS.txt) remain available for historical reference. The [desktop v1.0.0 user guide](USER-GUIDE.md) describes the earlier desktop workflow.
 
 ## What the application does
 
@@ -123,7 +135,7 @@ python -m pip install eva-fk1==0.1.2
 python -c "import eva_fk1; print(eva_fk1.__version__)"
 ```
 
-The Python adapter is published separately on [PyPI](https://pypi.org/project/eva-fk1/). It does not contain the native cryptographic engine. Download the verified Windows or Linux AMD64 executables from the [Master SDK v0.1.1 release](https://github.com/claytonralph/Eva-Galaxy-FK01/releases/tag/v0.1.1) and follow the developer documentation. Do not bypass executable verification. Go library v0.1.2, Python adapter v0.1.2, Master SDK v0.1.1 and desktop application v1.0.0 are separately versioned distributions.
+The Python adapter is published separately on [PyPI](https://pypi.org/project/eva-fk1/). It does not contain the native cryptographic engine. Download the verified Windows or Linux AMD64 executables from the [Master SDK v0.1.1 release](https://github.com/claytonralph/Eva-Galaxy-FK01/releases/tag/v0.1.1) and follow the developer documentation. Do not bypass executable verification. Go library v0.1.2, Python adapter v0.1.2, Master SDK v0.1.1 and GUARDIAN v1.0.1 are separately versioned distributions.
 
 The SDK is distributed under Apache 2.0, subject to applicable notices. The SDK v0.1.1 release is unsigned and provides SHA-256 integrity checksums. Independent security auditing and macOS native runtime qualification remain outstanding. The SDK version is separate from the desktop application version.
 
@@ -163,6 +175,6 @@ Please use the corresponding native cryptocurrency network and verify the addres
 
 ## Citation and licensing
 
-Please cite the technical white paper using [CITATION.cff](CITATION.cff). Original repository documentation is under [Apache 2.0](LICENSE), subject to the separate publication rights and third-party notices. The author identifies the Zenodo white paper deposit as Apache 2.0 and the consolidated research deposit as CC BY 4.0. See [publication rights](publications/RIGHTS.md) for the distinction between those records and the locally archived PDF. Software and bundled third-party components have their own applicable notices; redistribution review remains outstanding.
+Please cite the technical white paper using [CITATION.cff](CITATION.cff). Original repository documentation is under [Apache 2.0](LICENSE), subject to the separate publication rights and third-party notices. The author identifies the Zenodo white paper deposit as Apache 2.0 and the consolidated research deposit as CC BY 4.0. See [publication rights](publications/RIGHTS.md) for the distinction between those records and the locally archived PDF. Software and bundled third-party components have their own applicable notices. Identified third-party notice gaps for the four new macOS and Android packages have been addressed; this is not an exhaustive rights audit or a blanket licence grant.
 
 **EVA-GALAXY · Flying Key (FK-1) · VTM Labs**
