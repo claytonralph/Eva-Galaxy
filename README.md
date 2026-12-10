@@ -177,7 +177,7 @@ Version 1.0.1 Experimental is for controlled evaluation with consenting peers an
 ## EVA-GALAXY ecosystem
 
 <p align="center">
-  <img src="docs/media/eva-galaxy-ecosystem.svg" alt="VTM Labs research programme: GUARDIAN, FK-1 SDK, KEYFORGE and FK1-Hyper public repository, with scientific publications." width="100%">
+  <img src="docs/media/eva-galaxy-ecosystem.svg" alt="VTM Labs research programme: GUARDIAN, FK-1 SDK, KEYFORGE, VAULT and FK1-Hyper public repository, with scientific publications." width="100%">
 </p>
 
 | Project | Focus |
@@ -186,6 +186,7 @@ Version 1.0.1 Experimental is for controlled evaluation with consenting peers an
 | [FK-1 Developer SDK](https://github.com/claytonralph/Eva-Galaxy-FK01) | Native Go library and Python integration |
 | [EVA-GALAXY KEYFORGE 1.0](https://github.com/claytonralph/Eva-Galaxy-KEYFORGE) | Cryptographic randomness, mathematical extraction and entropy engineering |
 | [KEYFORGE scientific white paper](https://github.com/claytonralph/Eva-Galaxy-KEYFORGE/blob/main/docs/EVA-GALAXY-KEYFORGE-1.0-White-Paper%20FINAL.pdf) | Scientific architecture and engineering evidence |
+| [EVA-GALAXY VAULT 1.0](https://github.com/claytonralph/EVA-Galaxy--VAULT) | Offline encrypted archives and authenticated archive exchange · [Downloads](https://github.com/claytonralph/EVA-Galaxy--VAULT/releases/tag/v1.0.0-experimental) · [Go SDK](https://pkg.go.dev/github.com/claytonralph/EVA-Galaxy--VAULT/sdk/go@v0.1.0-experimental) · [Python SDK](https://pypi.org/project/eva-vault/0.1.0rc1/) |
 | [EVA-GALAXY FK1-Hyper](https://github.com/claytonralph/Eva-Galaxy-FK1-Hyper) | Related public project repository |
 
 ## Licence and citation
